@@ -1,0 +1,12 @@
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.sav
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
